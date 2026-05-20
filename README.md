@@ -56,7 +56,7 @@ Then open your browser to `http://localhost:8501`
 
 ## 🗂 Project Structure
 ```
-stock_dashboard/
+stockDashboard/
 ├── app.py              # Main Streamlit application
 ├── requirements.txt    # Python dependencies
 └── README.md           # This file
